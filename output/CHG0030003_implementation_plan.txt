@@ -1,0 +1,39 @@
+```json
+{
+  "implementation_plan": [
+    {
+      "step_number": 1,
+      "type": "Script",
+      "script_name": "insert.sql",
+      "destination_server": "louappwqs1023",
+      "destination_database": "rx_audit",
+      "comments": "Please execute the folder in the mentioned server, which creates impacts."
+    },
+    {
+      "step_number": 2,
+      "type": "SSIS Package",
+      "source_server": "loappwts2323",
+      "source_database": "rx_connect",
+      "ssis_project_name": "sre/hedis",
+      "destination_server": "louappwqs1212",
+      "destination_database": "rx_audit"
+    },
+    {
+      "step_number": 3,
+      "type": "Stored Procedure",
+      "source_server": "loappwts2323",
+      "source_database": "rx_connect",
+      "stored_procedure_name": "dbo[ewejw]",
+      "destination_server": "louappwqs1212",
+      "destination_database": "rx_audit"
+    },
+    {
+      "step_number": 4,
+      "type": "Environmental ID",
+      "variable_id": "qwqw-qwqe-fgrr-r1213-efrrgt",
+      "destination_server": "louappwqs2343",
+      "destination_database": "rx_audit"
+    }
+  ]
+}
+```
